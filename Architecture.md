@@ -1,5 +1,3 @@
-# Architecture
-
 ```text
 Your App ─▶ Proxy Core ─▶ OpenAI / Grok / local Llama
             │

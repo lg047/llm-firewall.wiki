@@ -1,5 +1,3 @@
-# LLM Safety-Proxy
-
 A drop-in reverse-proxy that:
 
 * **Filters** prompts & responses for PII, toxicity, jailbreaks, copyright.

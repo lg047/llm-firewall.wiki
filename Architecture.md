@@ -15,5 +15,3 @@ Policy file lives in policy/default.yml; hot-reload every 30 s.
 Evidence Vault stores tamper-proof JSON in an S3 bucket set to WORM.
 
 See Request-Lifecycle for the 8-step flow.
-
----

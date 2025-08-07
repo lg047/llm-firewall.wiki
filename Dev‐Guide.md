@@ -1,5 +1,3 @@
-# Developer Guide
-
 ## Local setup
 
 ```bash

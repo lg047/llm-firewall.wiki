@@ -1,5 +1,4 @@
 ```markdown
-# Request Lifecycle
 
 1. Prompt arrives at `/v1/chat/completions`.
 2. Quick scans (regex, toxicity, jailbreak).
